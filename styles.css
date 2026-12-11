@@ -1,0 +1,296 @@
+html{
+    color:#452e23;
+    font-family: "Anta", 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+margin:0% 5% 2% 5%;
+
+background: #5FA4E8FF;
+background: radial-gradient(circle, rgba(95, 164, 232, 1) 0%, rgba(255, 237, 227, 1) 100%);
+}
+
+
+.icon{
+height:40px;
+}
+
+main{
+    padding: 2% 0% 0% 5%;
+    background-color:#ffede3;
+
+}
+
+.oPages{
+    padding: 2% 0% 2% 5%;
+
+}
+
+#mainBox{
+
+    border: 5px solid #452e23;
+    width: 1330.3px;
+    margin: 0% 10% 0% 10%;
+}
+
+.mainPage{
+
+
+    background-image:url("image/star.png");
+    background-size: 55%;
+    background-repeat: no-repeat;
+    background-position:right bottom;
+
+}
+
+main > div{
+    display:inline-block;
+     padding:2%; 
+     vertical-align:top;
+}
+
+header{
+    font-family: "Rubik Spray Paint", 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+text-transform: uppercase;
+padding:2.5%;
+background: linear-gradient(89deg,rgba(255, 237, 227, 1) 44%, rgba(232, 94, 175, 1) 21%, rgba(232, 94, 175, 1) 72%, rgba(232, 150, 95, 1) 100%);
+
+}   
+
+
+footer{
+    background: #E8965FFF;
+    background: linear-gradient(89deg,rgba(232, 150, 95, 1) 3%, rgba(232, 94, 175, 1) 100%);
+    padding:2%;
+}
+
+footer > a{
+    color:white;
+}
+
+/*colored h1-h5*/
+.boxHeader{
+    font-family: "Rubik Spray Paint",  'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+    font-size:16pt;
+    background-color:#e85eaf ;
+    padding:2%;
+}
+
+.boxHeader2{
+    font-family: "Rubik Spray Paint",  'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+    font-size:16pt;
+    background-color:#5fa4e8ff ;
+    padding:2%;
+}
+
+
+.boxHeader3{
+    font-family: "Rubik Spray Paint",  'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+    font-size:16pt;
+    background-color:#e8965fff ;
+    padding:2%;
+}
+
+a{
+    color:#e85eaf;
+}
+
+/* nav */
+
+nav{
+    padding: 0;
+  width: 373px;
+  float: right;
+    background-color:#e8965f;
+    padding:0;
+}
+
+
+nav ul{
+    list-style:none;
+    margin: 0;
+   padding: 0 0;
+  }
+  
+  nav li{
+    display:inline-block;
+    margin:0.5em;
+  }
+  
+  nav li a{
+    display: block;
+    padding: 12px 16px;
+    color: #ffffff;
+    text-decoration: none;
+  }
+  
+  nav li a:hover, nav li a:focus{
+    background-color: #e85eaf;
+    color: #ffffff;
+  }
+  
+  nav a.current{color:#e85eaf;
+    border-bottom: 4px solid #e85eaf;} 
+  
+
+
+
+
+
+/*on index page*/
+.mainHeader{
+    font-family: "Rubik Spray Paint",  'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+    font-size:25pt;
+    background-color:#e85eaf ;
+    padding:1%;
+    
+    margin: 6% 0% 0% 0%;
+
+}
+
+.introP{
+    padding:2%;
+}
+
+
+
+/*on index page: card */
+
+#card{
+    background-color:#ffffff; padding:0px; width:35em; height:22em;
+
+border: #D7DBE0 4px solid;
+
+}
+
+#card > img{height:10em; float:left; margin:2%; }
+
+#card > h1{
+    background-color:#e8965f ;
+}
+
+#card > h2{
+    background-color:#F5EA78;
+}
+
+#card > p {
+    padding:2%;
+ 
+}
+
+
+/*on index page: goal*/
+
+#goalBox{
+  
+width:500px;
+height:500px;
+vertical-align:bottom;
+left: 180px;
+  top: 120px;
+position:relative;
+
+
+}
+
+#goalBox h5{
+ text-align:center;
+    font-family: "Rubik Spray Paint",  'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+    font-size:25pt;
+
+}
+
+#goalBox p{
+
+    padding: 0% 10% 0% 10%;
+}
+
+
+
+
+
+
+/*on project page*/
+
+.projectBox > section > a > h1{
+
+    font-size:13pt;
+    text-align: center;
+    background-color:#e8965f;
+    color:#452e23;
+    padding:3%;
+    position:sticky;
+
+
+}
+
+.projectBox > section > a{
+    color:#452e23;
+}
+
+
+.projectBox > section > p, .projectBox > section > img{
+
+    display:block;
+    padding:3%;
+}
+
+.projectBox > section > img{
+
+    width:250px;
+    text-align:center;
+    margin: 0 auto;
+
+}
+
+
+
+.projectBox{
+
+    border: 5px solid #452e23;
+    background-color:#ffede3;
+    padding:0;
+    width:300px;
+    height:300px;
+    margin:3%;
+    overflow-y: scroll;
+    
+}
+
+
+/*form page*/
+
+form{
+    padding:0% 5% 0% 2%;
+
+}
+
+
+fieldset{
+    width:490px;
+
+    border-color:#e85eaf;
+    margin:1% 0% 0% 0%;
+}
+
+#onbehalf{
+
+    list-style: none;
+
+}
+
+select, button, input, textarea{
+
+    border-color:#e85eaf;
+
+}
+
+select, button{
+background-color:white;
+    font-family: "Anta", 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+
+}
+
+
+form > button:focus, form > button:hover, form > input:focus, form > input:hover, form > textarea:focus,
+ form > textarea:hover,  form > fieldset:hover, 
+  form > fieldset:focus,  form > select:hover, 
+  form > select:focus{border-color:#e8965f;
+  }
