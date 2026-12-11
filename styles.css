@@ -209,7 +209,7 @@ position:relative;
 
 /*on project page*/
 
-.projectBox > section > a > h1{
+.projHead{
 
     font-size:13pt;
     text-align: center;
